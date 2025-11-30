@@ -3,7 +3,6 @@
 Thumbs.db
 
 # Archivos de editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -19,3 +18,5 @@ Thumbs.db
 # Archivos de backup
 *.bak
 *.backup
+config.bat
+node_modules

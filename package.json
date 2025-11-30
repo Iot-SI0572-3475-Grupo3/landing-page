@@ -4,8 +4,8 @@
   "description": "Landing page para el sistema inteligente de estacionamiento SmartPark",
   "main": "index.html",
   "scripts": {
-    "start": "npx http-server . -p 3000 -o",
-    "dev": "npx http-server . -p 3000 -o"
+    "start": "node init && npx http-server . -p 3000 -o",
+    "dev": "node init && npx http-server . -p 3000 -o"
   },
   "keywords": [
     "smartpark",
